@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "My Session Planner",
+    "slug": "TacticsBoard",
+    "version": "2.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#166534"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#166534"
+      },
+      "package": "com.lukematthew15.TacticsBoard"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "display": "standalone", 
+      "orientation": "default",
+      "themeColor": "#0f4523",
+      "backgroundColor": "#0f4523",
+      "shortName": "Planner",
+      "name": "My Session Planner",
+      "bundler": "metro"
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "0f4b4cee-7fd8-4f34-a22d-2c38325b5454"
+      }
+    }
+  }
+}
