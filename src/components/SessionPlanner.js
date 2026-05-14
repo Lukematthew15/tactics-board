@@ -374,15 +374,13 @@ const [isAppFullscreen, setIsAppFullscreen] = useState(false);
       } catch (e) { console.error("Capture Error:", e); }
   };
 
-  const handlePhaseSwitch = async (newPhase) => { 
-      await captureCurrentPhase();
-      setActivePhase(newPhase); 
-  };
-  
-  const generateDocument = async () => { 
-      await captureCurrentPhase();
-      handlePhaseSwitch('document'); 
-  };
+  const handlePhaseSwitch = (newPhase) => { 
+    setActivePhase(newPhase); 
+};
+
+const generateDocument = () => { 
+    setActivePhase('document'); 
+};
 
   // CRITICAL FIX: We must use 'useMemo' here so React doesn't generate a brand new empty array '[]' 
   // 60 times a second when the Document view is active, which triggers the infinite stack size error!

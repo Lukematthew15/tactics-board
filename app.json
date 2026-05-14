@@ -23,7 +23,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png",
-      "display": "standalone", 
+      "display": "standalone",
       "orientation": "default",
       "themeColor": "#0f4523",
       "backgroundColor": "#0f4523",
@@ -31,7 +31,9 @@
       "name": "My Session Planner",
       "bundler": "metro"
     },
-    "plugins": [],
+    "plugins": [
+      "expo-sharing"
+    ],
     "extra": {
       "eas": {
         "projectId": "0f4b4cee-7fd8-4f34-a22d-2c38325b5454"
